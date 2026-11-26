@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Прощальный квиз О’КЕЙ</title>
+  <link rel="stylesheet" href="dist/style.css">
+  <script src="quiz-config.js" defer></script>
+  <script src="dist/quiz.js" defer></script>
+</head>
+<body>
+  <main class="board">
+    <header>
+      <img class="brand" src="dist/okey-logo.png" alt="О’КЕЙ" width="1536" height="1536">
+      <span id="progress"></span>
+    </header>
+    <section id="intro">
+      <h1 id="quiz-title">Прощальный квиз</h1>
+      <p id="summary"></p>
+      <div id="team-section" hidden>
+        <h2>Команды</h2>
+        <ul id="teams"></ul>
+      </div>
+      <p id="error" role="alert" hidden></p>
+      <button id="start" disabled>Старт</button>
+    </section>
+    <section id="block-intro" hidden>
+      <p id="block-number"></p>
+      <h1 id="block-title" tabindex="-1"></h1>
+      <p id="block-question-count"></p>
+      <div class="controls">
+        <button id="start-block">Начать блок</button>
+        <button id="review-previous-block" hidden></button>
+      </div>
+    </section>
+    <section id="game" hidden>
+      <div class="round">
+        <p id="block"></p>
+        <span id="timer" role="timer"></span>
+      </div>
+      <div id="question">
+        <h1 id="prompt" tabindex="-1"></h1>
+        <p id="instruction"></p>
+        <ol id="options"></ol>
+        <div id="question-photos" hidden>
+          <div class="photo-frame" id="question-photo" hidden></div>
+          <figure id="answer-photo" hidden>
+            <figcaption>Фото ответа</figcaption>
+            <div class="photo-frame" id="answer-photo-image"></div>
+          </figure>
+        </div>
+        <p id="answer" hidden></p>
+      </div>
+      <div id="timeout" hidden>
+        <h1>Время вышло</h1>
+      </div>
+      <div class="controls">
+        <button id="previous">Назад</button>
+        <button id="next">Далее</button>
+        <button id="exit-block-review" hidden></button>
+      </div>
+    </section>
+    <section id="finish" hidden>
+      <h1 id="finished-title" tabindex="-1">Спасибо, команда!</h1>
+      <div class="controls">
+        <button id="review">К ответам</button>
+        <button id="review-last-block" hidden></button>
+        <button id="return-to-question">К последнему вопросу</button>
+        <button id="restart">На старт</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

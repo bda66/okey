@@ -1,0 +1,5 @@
+# Служебные файлы macOS и Windows
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini
+.idea
