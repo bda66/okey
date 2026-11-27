@@ -65,6 +65,40 @@ window.QUIZ_CONFIG = [
   },
   {
     "number": 2,
+    "title": "Мемы",
+    "questions": [
+      {
+        "title": "Угадай по мему, что за отдел.",
+        "type": "photo",
+        "seconds": 45,
+        "image": "mem-1.jpeg",
+        "answer": "Отдел Товародвижения"
+      },
+      {
+        "title": "Угадай по мему, что за отдел.",
+        "type": "photo",
+        "seconds": 45,
+        "image": "mem-2.jpeg",
+        "answer": "Коммерческий департамент"
+      },
+      {
+        "title": "Угадай по мему, что за отдел.",
+        "type": "photo",
+        "seconds": 45,
+        "image": "mem-3.jpeg",
+        "answer": "Отдел Аналитики"
+      },
+      {
+        "title": "Угадай по мему, что за отдел.",
+        "type": "photo",
+        "seconds": 45,
+        "image": "mem-4.jpeg",
+        "answer": "Отдел Прогнозирования"
+      }
+    ]
+  },
+  {
+    "number": 3,
     "title": "О’КЕЙ: люди, события, легенды",
     "questions": [
       {
@@ -165,7 +199,7 @@ window.QUIZ_CONFIG = [
     ]
   },
   {
-    "number": 3,
+    "number": 4,
     "title": "Угадай свой гипермаркет",
     "questions": [
       {
@@ -239,7 +273,7 @@ window.QUIZ_CONFIG = [
     ]
   },
   {
-    "number": 4,
+    "number": 5,
     "title": "Рабочая кухня О’КЕЙ",
     "questions": [
       {
@@ -305,7 +339,7 @@ window.QUIZ_CONFIG = [
     ]
   },
   {
-    "number": 5,
+    "number": 6,
     "title": "Факты, которые не забыть",
     "questions": [
       {
@@ -375,7 +409,7 @@ window.QUIZ_CONFIG = [
     ]
   },
   {
-    "number": 6,
+    "number": 7,
     "title": "Энциклопедия О’КЕЙ",
     "questions": [
       {
@@ -453,7 +487,7 @@ window.QUIZ_CONFIG = [
     ]
   },
   {
-    "number": 7,
+    "number": 8,
     "title": "Узнаёшь своих?",
     "questions": [
       {
@@ -531,7 +565,7 @@ window.QUIZ_CONFIG = [
     ]
   },
   {
-    "number": 8,
+    "number": 9,
     "title": "О’КЕЙ, это было!",
     "questions": [
       {
